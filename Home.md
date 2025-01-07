@@ -1,1 +1,1 @@
-Welcome to the vscode-extensible-markdown wiki!
+Welcome to the Extensible Markdown wiki!
