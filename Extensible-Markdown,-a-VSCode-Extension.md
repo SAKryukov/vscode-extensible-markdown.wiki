@@ -1,5 +1,3 @@
-## Extensible Markdown
-
 [Documentation](https://sakryukov.github.io/vscode-extensible-markdown)
 
 [Original publication](https://sakryukov.github.io/publications/2017-06-29.All-in-One-Toolchain-for-Article-Writing-with-Visual-Studio-Code.html)
